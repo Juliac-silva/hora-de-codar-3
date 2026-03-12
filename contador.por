@@ -1,14 +1,14 @@
 programa {
   funcao inicio() {
     
-    inteiro contador = 10
+    inteiro n, contador
 
-    enquanto(contador >= 1)
+    escreva("Informe um valor: ")
+    leia (n)
+
+    para (contador = 1; contador <= n; contador++)
     {
       escreva("Contador: " + contador + "\n")
-      contador = contador - 1
     }
-
-    escreva("Fim da contagem.")
   }
 }
